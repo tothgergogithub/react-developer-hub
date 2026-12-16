@@ -1,12 +1,14 @@
 import Navigation from "./Navigation"
 export default function Header(){
     const links=[
-        
+        {href:"#felhasznalok", value:"Felhasználók"},
+        {href:"#projektek", value: "Projektek"},
+        {href: "#statisztikák", value:"Statisztikák"}
     ]
     return(
         <>
-        <h1>React Developer Hub </h1>
-    
+        
+        <Navigation text={links}/>
         </>
     )
 }
